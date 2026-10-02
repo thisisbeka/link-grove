@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Title: documentation Pages: 1 -->
+<svg width="397pt" height="81pt"
+ viewBox="0.00 0.00 396.80 80.53" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 66.13)">
+<title>documentation</title>
+<!-- guide/record.md -->
+<g id="node1" class="node">
+<title>guide/record.md</title>
+<path fill="#c8f4e4" stroke="#258579" d="M103,-51.73C103,-51.73 12,-51.73 12,-51.73 6,-51.73 0,-45.73 0,-39.73 0,-39.73 0,-27.73 0,-27.73 0,-21.73 6,-15.73 12,-15.73 12,-15.73 103,-15.73 103,-15.73 109,-15.73 115,-21.73 115,-27.73 115,-27.73 115,-39.73 115,-39.73 115,-45.73 109,-51.73 103,-51.73"/>
+<text text-anchor="middle" x="57.5" y="-30.63" font-family="DejaVu Sans" font-size="12.00" fill="#153429">guide/record.md</text>
+</g>
+<!-- guide/station.md -->
+<g id="node2" class="node">
+<title>guide/station.md</title>
+<path fill="#c8f4e4" stroke="#258579" d="M252,-51.73C252,-51.73 159,-51.73 159,-51.73 153,-51.73 147,-45.73 147,-39.73 147,-39.73 147,-27.73 147,-27.73 147,-21.73 153,-15.73 159,-15.73 159,-15.73 252,-15.73 252,-15.73 258,-15.73 264,-21.73 264,-27.73 264,-27.73 264,-39.73 264,-39.73 264,-45.73 258,-51.73 252,-51.73"/>
+<text text-anchor="middle" x="205.5" y="-30.63" font-family="DejaVu Sans" font-size="12.00" fill="#153429">guide/station.md</text>
+</g>
+<!-- guide/record.md&#45;&gt;guide/station.md -->
+<g id="edge1" class="edge">
+<title>guide/record.md&#45;&gt;guide/station.md</title>
+<path fill="none" stroke="#739990" d="M115.37,-27.13C122.25,-27 129.34,-26.95 136.37,-26.99"/>
+<polygon fill="#739990" stroke="#739990" points="136.55,-30.49 146.59,-27.11 136.63,-23.49 136.55,-30.49"/>
+</g>
+<!-- guide/station.md&#45;&gt;guide/record.md -->
+<g id="edge2" class="edge">
+<title>guide/station.md&#45;&gt;guide/record.md</title>
+<path fill="none" stroke="#739990" d="M146.59,-40.35C139.68,-40.47 132.59,-40.51 125.57,-40.46"/>
+<polygon fill="#739990" stroke="#739990" points="125.41,-36.96 115.37,-40.33 125.32,-43.96 125.41,-36.96"/>
+</g>
+<!-- index.md -->
+<g id="node3" class="node">
+<title>index.md</title>
+<path fill="#c8f4e4" stroke="#258579" d="M356,-51.73C356,-51.73 308,-51.73 308,-51.73 302,-51.73 296,-45.73 296,-39.73 296,-39.73 296,-27.73 296,-27.73 296,-21.73 302,-15.73 308,-15.73 308,-15.73 356,-15.73 356,-15.73 362,-15.73 368,-21.73 368,-27.73 368,-27.73 368,-39.73 368,-39.73 368,-45.73 362,-51.73 356,-51.73"/>
+<text text-anchor="middle" x="332" y="-30.63" font-family="DejaVu Sans" font-size="12.00" fill="#153429">index.md</text>
+</g>
+<!-- guide/station.md&#45;&gt;index.md -->
+<g id="edge3" class="edge">
+<title>guide/station.md&#45;&gt;index.md</title>
+<path fill="none" stroke="#739990" d="M264.01,-27C271.29,-26.94 278.65,-27.01 285.7,-27.21"/>
+<polygon fill="#739990" stroke="#739990" points="285.64,-30.71 295.76,-27.58 285.9,-23.71 285.64,-30.71"/>
+</g>
+<!-- index.md&#45;&gt;guide/record.md -->
+<g id="edge4" class="edge">
+<title>index.md&#45;&gt;guide/record.md</title>
+<path fill="none" stroke="#739990" d="M295.96,-16.68C285.88,-12.59 274.71,-8.81 264,-6.73 212.95,3.17 198.43,0.94 147,-6.73 137.57,-8.14 127.75,-10.34 118.23,-12.9"/>
+<polygon fill="#739990" stroke="#739990" points="117.11,-9.58 108.45,-15.68 119.03,-16.31 117.11,-9.58"/>
+</g>
+<!-- index.md&#45;&gt;guide/station.md -->
+<g id="edge5" class="edge">
+<title>index.md&#45;&gt;guide/station.md</title>
+<path fill="none" stroke="#739990" d="M295.76,-39.88C288.96,-40.2 281.62,-40.39 274.18,-40.46"/>
+<polygon fill="#739990" stroke="#739990" points="274.01,-36.96 264.01,-40.46 274.01,-43.96 274.01,-36.96"/>
+</g>
+</g>
+</svg>
